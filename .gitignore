@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# Build artifacts & TypeScript cache
+dist/
+*.tsbuildinfo
+coverage/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
